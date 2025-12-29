@@ -1,7 +1,7 @@
 # Hi, I'm Skitro 👋
 
 I'm a tech enthusiast who loves **electronics, coding, and building cool stuff**.  
-My goal is to study **Electronics Engineering at university** and learn how hardware and software work together.
+My goal is to study **Electronics Engineering** and learn how hardware and software work together.
 
 ## About Me
 - 💻 Currently learning **Programing**, **Electronics**, **Networking**
